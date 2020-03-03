@@ -101,8 +101,13 @@ A new custom quality rule available in Dashboard or with REST API.
 ## Release Notes
 
 ## Version 1.0.0 Release Notes
+* Private release   
+
+## Version 1.0.1 Release Notes
 * Initial publication
 
-
+## Version 1.0.2 Release Notes
+* Addition of pattern to skip comments   
+* Industrialization of pattern's regexp    
 
 
