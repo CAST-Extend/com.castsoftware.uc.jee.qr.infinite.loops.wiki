@@ -75,10 +75,10 @@ As for any analysis, the following checks must be performed in order to ensure c
 * Open the log with Log Viewer   
 * Locate the first message : `Running plugin com.castsoftware.uc.jee.qr.infinite.loops...`    
 * Read the messages, and check for any Traceback (Python stack trace)     
-* If no Traceback, the last message should in the following summary:  
-* STATISTICS for AIA expectation: Number of .java programs scanned : 73  
-* STATISTICS for AIA expectation: Number of Java programs with violation for Infinite Loop pattern: 2    
-* If no Traceback, please report the issue to your CAST point of contact (This extension is not support by CAST Support).       
+* If no Traceback, the last message should include the following summary:  
+`STATISTICS for AIA expectation: Number of .java programs scanned : 73  `
+`STATISTICS for AIA expectation: Number of Java programs with violation for Infinite Loop pattern: 2`    
+* In case of Traceback, please report the issue to your CAST point of contact (This extension is not supported by CAST Support).       
 
 
 # Sample of abnormal execution
@@ -135,5 +135,5 @@ A bookmark (here in line 28) indicate the anti-pattern detected.
 * Industrialization of pattern's regexp    
 
 ## Version 1.0.3 Release Notes
-* Fix issue RuntimeError: Property Property(JEE_QR_Infinite_Loops_CustomMetrics.numberOfWhileTruePattern,2115001) was not declared as hanlded for that type Type(CAST_SpringMVC_GetOperation,1020039)    
+* Fixed issue RuntimeError: Property Property(JEE_QR_Infinite_Loops_CustomMetrics.numberOfWhileTruePattern,2115001) was not declared as hanlded for that type Type(CAST_SpringMVC_GetOperation,1020039)    
 * Release for tests by customer    
