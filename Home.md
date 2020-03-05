@@ -69,10 +69,16 @@ As for any analysis, the following checks must be performed in order to ensure c
 * Check the logs described below:     
 **ApplicationExtension log**     
 
-TBD once tested fully.    
+* From CMS interactive execution, select the task `Run extensions after analysis` :    
+* ApplicationExtension log fullpath is displayed in the `Statistics` pane as follow:
 
-XXXXXXXXXXXXX
-XXXXXXXXXX
+* Open the log with Log Viewer   
+* Locate the first message : `Running plugin com.castsoftware.uc.jee.qr.infinite.loops...`    
+* Read the messages, and check for any Traceback (Python stack trace)     
+* If no Traceback, the last message should in the following summary:  
+* STATISTICS for AIA expectation: Number of .java programs scanned : 73  
+* STATISTICS for AIA expectation: Number of Java programs with violation for Infinite Loop pattern: 2    
+* If no Traceback, please report the issue to your CAST point of contact (This extension is not support by CAST Support).       
 
 <a name="expect"></a>
 # What results can you expect?
