@@ -83,10 +83,10 @@ As for any analysis, the following checks must be performed in order to ensure c
 
 # Sample of abnormal execution
 In case of error in extension's code, the following message will be available in CMS Task window, and execution will be aborted:    
-https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.jee.qr.infinite.loops/master/End_Application_issue.png
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.jee.qr.infinite.loops/master/End_Application_issue.png)
 
 A Traceback will be dumped in the ApplicationExtension log:
-https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.jee.qr.infinite.loops/master/End_Application_issue_2.png
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.jee.qr.infinite.loops/master/End_Application_issue_2.png)
 
 
 <a name="expect"></a>
@@ -96,7 +96,7 @@ A new custom quality rule available in Dashboard or with REST API.
 
 Sample violation display in Engineering Dashboard:   
 A bookmark (here in line 28) indicate the anti-pattern detected.     
-https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.jee.qr.infinite.loops/master/ED_violation_sample.png
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.jee.qr.infinite.loops/master/ED_violation_sample.png)
 
 
 <a name="rules"></a>
