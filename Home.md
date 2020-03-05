@@ -71,7 +71,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 
 * From CMS interactive execution, select the task `Run extensions after analysis` :    
 * ApplicationExtension log fullpath is displayed in the `Statistics` pane as follow:
-
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.jee.qr.infinite.loops/master/AppLevelLog.png)
 * Open the log with Log Viewer   
 * Locate the first message : `Running plugin com.castsoftware.uc.jee.qr.infinite.loops...`    
 * Read the messages, and check for any Traceback (Python stack trace)     
