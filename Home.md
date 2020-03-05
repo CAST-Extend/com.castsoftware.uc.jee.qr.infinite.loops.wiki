@@ -89,12 +89,16 @@ A new custom quality rule available in Dashboard or with REST API.
 <a name="KnownIssues"></a>
 # Known issues
 
-- simple implementation   
+- Not resistant to bookmark error (if the object returned by `my_find_most_specific_object` is not of the desired type (the types that accept a save_violation for the custom property `JEE_QR_Infinite_Loops_CustomMetrics.numberOfWhileTruePattern`.    
+   
 
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
 - does not use dataflow technology : result is basic.  
+- simple heuristic : complex patterns are not detected : false negative.    
+- simple heuristic : detected patterns are most of time false positive, so a manual check on break presence is required.    
+
 
 
 <a name="RNs"></a>
@@ -104,10 +108,13 @@ A new custom quality rule available in Dashboard or with REST API.
 * Private release   
 
 ## Version 1.0.1 Release Notes
-* Initial publication
+* Private release 
 
 ## Version 1.0.2 Release Notes
+* Public release 
 * Addition of pattern to skip comments   
 * Industrialization of pattern's regexp    
 
-
+## Version 1.0.3 Release Notes
+* Fix issue RuntimeError: Property Property(JEE_QR_Infinite_Loops_CustomMetrics.numberOfWhileTruePattern,2115001) was not declared as hanlded for that type Type(CAST_SpringMVC_GetOperation,1020039)    
+* Release for tests by customer    
