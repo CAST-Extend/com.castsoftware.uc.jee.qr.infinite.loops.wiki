@@ -49,7 +49,13 @@ no configuration required
 <a name="Operation"></a>
 # Operation instructions
 
-**Manage** the extension (ServMan) or **INCLUDE** the extension (AIP Console)        
+**Manage** the extension (ServMan) or **INCLUDE** the extension (AIP Console)     
+
+The extension to download from Download Manager is the following:    
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.jee.qr.infinite.loops/master/Extension-Downloader.png)
+
+The extension to manage in Server Manager is the following:    
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.jee.qr.infinite.loops/master/SRV-ManageExtension.png)   
 
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
