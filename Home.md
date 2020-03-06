@@ -51,10 +51,10 @@ no configuration required
 
 **Manage** the extension (ServMan) or **INCLUDE** the extension (AIP Console)     
 
-The extension to download from Download Manager is the following:    
+The extension to download from **Download Manager** is the following:    
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.jee.qr.infinite.loops/master/Extension-Downloader.png)
 
-The extension to manage in Server Manager is the following:    
+The extension to manage in **Server Manager** is the following:    
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.jee.qr.infinite.loops/master/SRV-ManageExtension.png)   
 
 <a name="preparation"></a>
@@ -72,7 +72,7 @@ Normal process
 ## Checks to be performed upon analysis
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
-* Check the logs described below:     
+* Check the log described below:     
 **ApplicationExtension log**     
 
 * From CMS interactive execution, select the task `Run extensions after analysis` :    
@@ -81,9 +81,10 @@ As for any analysis, the following checks must be performed in order to ensure c
 * Open the log with Log Viewer   
 * Locate the first message : `Running plugin com.castsoftware.uc.jee.qr.infinite.loops...`    
 * Read the messages, and check for any Traceback (Python stack trace)     
-* If no Traceback, the last message should include the following summary:  
-`STATISTICS for AIA expectation: Number of .java programs scanned : 73  `
-`STATISTICS for AIA expectation: Number of Java programs with violation for Infinite Loop pattern: 2`    
+* If no Traceback, the last 2 messages should include the following summary:  
+`STATISTICS for AIA expectation: Number of .java programs scanned : 73  `      
+`STATISTICS for AIA expectation: Number of Java artifacts with violation for Infinite Loop pattern: 2`    
+==> The second number will be report as violation in Engineering Dashboard.    
 * In case of Traceback, please report the issue to your CAST point of contact (This extension is not supported by CAST Support).       
 
 
@@ -99,6 +100,10 @@ A Traceback will be dumped in the ApplicationExtension log:
 # What results can you expect?
 
 A new custom quality rule available in Dashboard or with REST API.       
+
+**Search** for this custom quality rule in Engineering Dashboard:    
+Use the search feature (and type `exit condition` for instance):      
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.jee.qr.infinite.loops/master/ED_Search.png)
 
 Sample violation display in Engineering Dashboard:   
 A bookmark (here in line 28) indicate the anti-pattern detected.     
