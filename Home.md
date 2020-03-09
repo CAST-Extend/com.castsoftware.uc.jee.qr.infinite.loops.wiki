@@ -148,3 +148,8 @@ A bookmark (here in line 28) indicate the anti-pattern detected.
 ## Version 1.0.3 Release Notes
 * Fixed issue RuntimeError: Property Property(JEE_QR_Infinite_Loops_CustomMetrics.numberOfWhileTruePattern,2115001) was not declared as hanlded for that type Type(CAST_SpringMVC_GetOperation,1020039)    
 * Release for tests by customer    
+
+## Version 1.0.4 Release Notes
+* Fixed issue incorrect counter in log message      
+* Refactoring of application level code    
+
