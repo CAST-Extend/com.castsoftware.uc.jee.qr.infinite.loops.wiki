@@ -119,8 +119,11 @@ A bookmark (here in line 28) indicate the anti-pattern detected.
 <a name="KnownIssues"></a>
 # Known issues
 
-- Not resistant to bookmark error (if the object returned by `my_find_most_specific_object` is not of the desired type (the types that accept a save_violation for the custom property `JEE_QR_Infinite_Loops_CustomMetrics.numberOfWhileTruePattern`.    
-   
+- Not resistant to bookmark error (if the object returned by `my_find_most_specific_object` is not of the desired type (the types that accept a save_violation for the custom property `JEE_QR_Infinite_Loops_CustomMetrics.numberOfWhileTruePattern`.     ==> Fixed in v1.0.3.    
+ 
+- Quality Rule does not appear in Dashboard, whene AIP is < v8.3.15    
+This has been dicovered lately.    
+The current implementation (as of v1.0.4) rely on a scope (SETID) that has been introduced in 8.3.15 only.   
 
 <a name="Limitations"></a>
 # Limitations and potential enhancements
