@@ -155,4 +155,8 @@ The current implementation (as of v1.0.4) rely on a scope (SETID) that has been 
 ## Version 1.0.4 Release Notes
 * Fixed issue incorrect counter in log message      
 * Refactoring of application level code    
+* Restricted download to AIp 8.3.15 and above, due to the usage of a standard SETID available since 8.3.15 only   
 
+## Version 1.0.5 Release Notes
+* Moved scope from 559 to 550, the latter being available to all versions of AIP 8.3.x  
+* Adapted the QR documentation accordingly    
