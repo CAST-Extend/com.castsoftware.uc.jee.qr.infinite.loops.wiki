@@ -115,23 +115,26 @@ A bookmark (here in line 28) indicate the anti-pattern detected.
 
 2115000 - Avoid loops with always true exit condition  
 
+This custom quality rule uses basic patterns, so the reported violations are only suspicious loops, not necessary deemed infinite loops.    
+Once available in Engineering Dashboard, the Key User must review the entire loop, and check if the rest of the logic allow proper exit conditions, with break, retunr or exit statements.    
+
 
 <a name="KnownIssues"></a>
 # Known issues
 
-- Not resistant to bookmark error (if the object returned by `my_find_most_specific_object` is not of the desired type (the types that accept a save_violation for the custom property `JEE_QR_Infinite_Loops_CustomMetrics.numberOfWhileTruePattern`.     ==> Fixed in v1.0.3.    
+- Not resistant to bookmark error (if the object returned by `my_find_most_specific_object` is not of the desired type (the types that accept a save_violation for the custom property `JEE_QR_Infinite_Loops_CustomMetrics.numberOfWhileTruePattern`.     **==> Fixed in v1.0.3.**    
  
-- Quality Rule does not appear in Dashboard, whene AIP is < v8.3.15    
+- Quality Rule does not appear in Dashboard, when AIP is < v8.3.15    
 This has been dicovered lately.    
-The current implementation (as of v1.0.4) rely on a scope (SETID) that has been introduced in 8.3.15 only.   
+Root cause : The current implementation (as of v1.0.4) rely on a scope (SETID) that has been introduced in 8.3.15 only.   
+**==> Fixed in v1.0.5.**  
 
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
 - does not use dataflow technology : result is basic.  
-- simple heuristic : complex patterns are not detected : false negative.    
+- simple heuristic : complex patterns are not detected : potential false negative.    
 - simple heuristic : detected patterns are most of time false positive, so a manual check on break presence is required.    
-
 
 
 <a name="RNs"></a>
@@ -155,7 +158,7 @@ The current implementation (as of v1.0.4) rely on a scope (SETID) that has been 
 ## Version 1.0.4 Release Notes
 * Fixed issue incorrect counter in log message      
 * Refactoring of application level code    
-* Restricted download to AIp 8.3.15 and above, due to the usage of a standard SETID available since 8.3.15 only   
+* Restricted download to AIP 8.3.15 and above, due to the usage of a standard SETID available since 8.3.15 only   
 
 ## Version 1.0.5 Release Notes
 * Moved scope from 559 to 550, the latter being available to all versions of AIP 8.3.x  
