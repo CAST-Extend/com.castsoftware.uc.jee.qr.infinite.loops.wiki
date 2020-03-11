@@ -34,7 +34,7 @@ It runs at end of application extension point.
 # CAST AIP versions compatibility
 
 Releases 1.0.0 to 1.0.4 are compatible with **all AIP versions from 8.3.15** and above.    
-They are **_not compatible_** with AIP versions below 8.3.15.
+They are **_not compatible_** with AIP versions below 8.3.15.    
 Release 1.0.5 and above are compatible with **all AIP versions from 8.3.3** and above.    
 
 <a name="SupportedDBMS"></a>
