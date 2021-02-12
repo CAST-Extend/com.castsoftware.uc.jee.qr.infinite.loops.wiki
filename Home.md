@@ -165,3 +165,7 @@ Root cause : The current implementation (as of v1.0.4) rely on a scope (SETID) t
 ## Version 1.0.5 Release Notes
 * Moved scope from 559 to 550, the latter being available to all versions of AIP 8.3.x  
 * Adapted the QR documentation accordingly    
+
+## Version 1.1.0 Release Notes
+* Updated Tools for Master Files compilation and pck generation     
+* new InstallScripts folder : moved to 2021 mode, with empty scope.  
