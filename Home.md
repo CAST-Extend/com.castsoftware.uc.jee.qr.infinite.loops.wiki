@@ -118,7 +118,7 @@ A bookmark (here in line 28) indicate the anti-pattern detected.
 2115000 - Avoid loops with always true exit condition  
 
 This custom quality rule uses basic patterns, so the reported violations are only suspicious loops, not necessary deemed infinite loops.    
-Once available in Engineering Dashboard, the Key User must review the entire loop, and check if the rest of the logic allow proper exit conditions, with break, retunr or exit statements.    
+Once the result is available in Engineering Dashboard, the Key User must review the entire loop code, and check manually if the rest of the logic allow proper exit conditions, with break, return or exit statements.    
 
 
 <a name="KnownIssues"></a>
@@ -127,7 +127,7 @@ Once available in Engineering Dashboard, the Key User must review the entire loo
 - Not resistant to bookmark error (if the object returned by `my_find_most_specific_object` is not of the desired type (the types that accept a save_violation for the custom property `JEE_QR_Infinite_Loops_CustomMetrics.numberOfWhileTruePattern`.     **==> Fixed in v1.0.3.**    
  
 - Quality Rule does not appear in Dashboard, when AIP is < v8.3.15    
-This has been dicovered lately.    
+This has been discovered lately.    
 Root cause : The current implementation (as of v1.0.4) rely on a scope (SETID) that has been introduced in 8.3.15 only.   
 **==> Fixed in v1.0.5.**  
 
